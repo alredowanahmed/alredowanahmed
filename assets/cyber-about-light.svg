@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310" role="img" aria-labelledby="title desc">
+  <title id="title">About — developer profile and focus areas</title>
+  <desc id="desc">Three terminal-style panels for product engineering, AI and automation, and cybersecurity learning.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7fafe"/><stop offset="1" stop-color="#e8eef8"/></linearGradient>
+    <linearGradient id="cyan" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#3b82f6"/></linearGradient>
+    <linearGradient id="green" x1="0" x2="1"><stop offset="0" stop-color="#34d399"/><stop offset="1" stop-color="#22c55e"/></linearGradient>
+  </defs>
+  <rect width="1200" height="310" rx="16" fill="url(#bg)" stroke="#cbd5e1"/>
+  <path d="M20 50H1180" stroke="#cbd5e1"/>
+  <circle cx="28" cy="25" r="4" fill="#fb7185"/><circle cx="43" cy="25" r="4" fill="#fbbf24"/><circle cx="58" cy="25" r="4" fill="#34d399"/>
+  <text x="82" y="29" fill="#0e7490" font-family="monospace" font-size="12">cat /etc/profile/focus.conf</text>
+  <text x="1170" y="29" fill="#64748b" text-anchor="end" font-family="monospace" font-size="11">3 MODULES LOADED</text>
+
+  <g transform="translate(22 70)">
+    <rect width="365" height="214" rx="10" fill="#ffffff" stroke="#0e7490"/>
+    <rect width="365" height="4" rx="2" fill="url(#cyan)"/>
+    <text x="22" y="35" fill="#0e7490" font-family="monospace" font-size="11">01 / PRODUCT ENGINEERING</text>
+    <text x="22" y="73" fill="#0f172a" font-family="Arial, sans-serif" font-size="20" font-weight="700">Build useful products.</text>
+    <text x="22" y="105" fill="#475569" font-family="Arial, sans-serif" font-size="14">Web applications, responsive interfaces,</text>
+    <text x="22" y="127" fill="#475569" font-family="Arial, sans-serif" font-size="14">APIs, and practical full-stack workflows.</text>
+    <path d="M22 156H340" stroke="#20364d"/>
+    <text x="22" y="182" fill="#0e7490" font-family="monospace" font-size="12">React / TypeScript / Node / Supabase</text>
+  </g>
+
+  <g transform="translate(418 70)">
+    <rect width="365" height="214" rx="10" fill="#f0fdf4" stroke="#15803d"/>
+    <rect width="365" height="4" rx="2" fill="url(#green)"/>
+    <text x="22" y="35" fill="#047857" font-family="monospace" font-size="11">02 / AI SYSTEMS &amp; AUTOMATION</text>
+    <text x="22" y="73" fill="#0f172a" font-family="Arial, sans-serif" font-size="20" font-weight="700">Connect ideas to tools.</text>
+    <text x="22" y="105" fill="#475569" font-family="Arial, sans-serif" font-size="14">Agent workflows, MCP integrations,</text>
+    <text x="22" y="127" fill="#475569" font-family="Arial, sans-serif" font-size="14">creator tooling, and repeatable automation.</text>
+    <path d="M22 156H340" stroke="#203a32"/>
+    <text x="22" y="182" fill="#047857" font-family="monospace" font-size="12">Gemini / MCP / Agent Skills / Workflows</text>
+  </g>
+
+  <g transform="translate(814 70)">
+    <rect width="365" height="214" rx="10" fill="#f5f3ff" stroke="#6d28d9"/>
+    <rect width="365" height="4" rx="2" fill="#a78bfa"/>
+    <text x="22" y="35" fill="#6d28d9" font-family="monospace" font-size="11">03 / SECURITY LEARNING</text>
+    <text x="22" y="73" fill="#0f172a" font-family="Arial, sans-serif" font-size="20" font-weight="700">Understand the attack.</text>
+    <text x="22" y="105" fill="#51466e" font-family="Arial, sans-serif" font-size="14">Learning web security, Linux, OSINT,</text>
+    <text x="22" y="127" fill="#51466e" font-family="Arial, sans-serif" font-size="14">and defensive thinking through practice.</text>
+    <path d="M22 156H340" stroke="#342b50"/>
+    <text x="22" y="182" fill="#6d28d9" font-family="monospace" font-size="12">Learn / Test / Document / Improve</text>
+  </g>
+</svg>
