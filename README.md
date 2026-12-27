@@ -1,61 +1,45 @@
-<h1 align="center">Hi 👋, I'm AL Redowan Ahamed Fahim <h1>
-<h3 align="center">A passionate Front-End and WordPress Developer from Bangladesh 🇧🇩</h3>
+# AL Redowan Ahamed Fahim
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=fahimdj071&label=Profile%20views&color=0e75b6&style=flat" alt="fahimdj071" />
-</p>
+**Student & Independent Developer · Bangladesh**
 
----
+I build practical web applications, experiment with AI agents and automation, and explore cybersecurity and OSINT.
 
-### 👨‍💻 About Me
+My focus is on turning ideas into useful products with clear interfaces, reliable integrations, and straightforward documentation.
 
-- 🔭 I’m currently building full-stack projects using **React.js**, **Next.js**, and **Node.js**
-- 🌱 Learning deeply about **TypeScript**, **MongoDB**, and **API integrations**
-- 🧠 Focused on building modern UIs, scalable APIs, and performance-driven web apps
-- ⚡ Fun Fact: I also have a background in **WordPress** and **elementor-based site building**
-- 📫 Reach me at: **fahimdj071@gmail.com**
+## Focus areas
 
----
+- **Web development:** React, JavaScript, Vite, responsive interfaces
+- **Backend & integrations:** Supabase, APIs, Node.js workflows
+- **AI agents:** MCP tools, agent workflows, prompt and automation systems
+- **Cybersecurity learning:** Web security, OSINT, and hands-on technical experiments
 
-### 🛠️ Tech Stack
+## Selected work
 
-**Frontend**  
-![HTML](https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white)  
-![CSS](https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white)  
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black)  
-![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black)  
-![Next.js](https://img.shields.io/badge/-Next.js-000000?logo=next.js&logoColor=white)  
-![Figma](https://img.shields.io/badge/-Figma-F24E1E?logo=figma&logoColor=white)
+| Project | What it is |
+|---|---|
+| [BashaBari](https://bashabari.pro.bd) | A Bangladesh-focused rental and property platform. [Source code](https://github.com/alredowanahmed/BashaBari) |
+| [Hermes](https://github.com/alredowanahmed/hermes) | AI-agent and developer-tool experiments. |
+| [Public repositories](https://github.com/alredowanahmed?tab=repositories) | Explore my web, automation, and technical projects. |
 
-**Backend & Tools**  
-![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=node.js&logoColor=white)  
-![Express.js](https://img.shields.io/badge/-Express.js-000000?logo=express&logoColor=white)  
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?logo=mongodb&logoColor=white)  
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?logo=mysql&logoColor=white)  
-![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white)  
-![WordPress](https://img.shields.io/badge/-WordPress-21759B?logo=wordpress&logoColor=white)
+## Technologies I work with
 
----
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat&logo=javascript&logoColor=F7DF1E)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-181818?style=flat&logo=supabase&logoColor=3ECF8E)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![MCP](https://img.shields.io/badge/Model_Context_Protocol-333333?style=flat)
 
-### 📈 GitHub Stats
+## Find me online
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=al-redowan&show_icons=true&theme=tokyonight" alt="Fahim's GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=al-redowan&theme=tokyonight" alt="Fahim's GitHub Streak" />
-</p>
+- **Portfolio:** https://alredowanahmed.pro.bd
+- **GitHub:** https://github.com/alredowanahmed
+- **LinkedIn:** https://www.linkedin.com/in/alredowanahmed
+- **Facebook:** https://facebook.com/alredowanahmed
+- **Instagram:** https://www.instagram.com/alredowanahmed
+- **Telegram:** https://t.me/alredowanahmed
 
 ---
 
-### 🌍 Let’s Connect
-
-[![Portfolio](https://img.shields.io/badge/-Portfolio-000?style=flat&logo=Portfolio&logoColor=white)](http://alredowanahmed.pro.bd)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alredowanahmed)
-[![Facebook](https://img.shields.io/badge/-Facebook-1877F2?logo=facebook&logoColor=white)](https://facebook.com/alredowanahmed)
-[![Mail](https://img.shields.io/badge/-Gmail-EA4335?logo=gmail&logoColor=white)](mailto:fahimdj071@gmail.com)
-
----
-
-⭐️ From [@fahimdj071](https://github.com/alredowanahmed)
+I value useful projects, honest documentation, and continuous learning.
