@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
+  <title id="title">AL Redowan Ahamed Fahim — Developer, AI Systems and Cybersecurity Learner</title>
+  <desc id="desc">A dark cyber-console portfolio banner with a shield motif, terminal window, system grid and neon cyan and green accents.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7fafe"/>
+      <stop offset=".55" stop-color="#eef3f9"/>
+      <stop offset="1" stop-color="#e8eef8"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" x2="1">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset=".52" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
+    <radialGradient id="glowA">
+      <stop offset="0" stop-color="#0ea5e9" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#0ea5e9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#dbe5ef" stroke-width=".8" opacity=".55"/>
+      <circle cx="0" cy="0" r="1.2" fill="#2dd4bf" opacity=".3"/>
+    </pattern>
+    <filter id="blur"><feGaussianBlur stdDeviation="22"/></filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="430" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="430" rx="20" fill="url(#grid)" opacity=".72"/>
+  <circle cx="900" cy="190" r="240" fill="url(#glowA)" filter="url(#blur)"/>
+  <circle cx="1110" cy="40" r="190" fill="url(#glowB)" filter="url(#blur)"/>
+  <rect x="1" y="1" width="1198" height="428" rx="19" fill="none" stroke="#cbd5e1"/>
+  <path d="M20 58H1180" stroke="#23334b"/>
+  <circle cx="28" cy="30" r="5" fill="#fb7185"/>
+  <circle cx="46" cy="30" r="5" fill="#fbbf24"/>
+  <circle cx="64" cy="30" r="5" fill="#34d399"/>
+  <text x="88" y="34" fill="#475569" font-family="monospace" font-size="13" letter-spacing="1">REDOWAN@DEV-NODE:~ / PROFILE</text>
+  <text x="1168" y="34" fill="#34d399" text-anchor="end" font-family="monospace" font-size="12">SYSTEM / ONLINE</text>
+
+  <g>
+    <text x="54" y="112" fill="#0e7490" font-family="monospace" font-size="13" letter-spacing="3">INDEPENDENT DEVELOPER</text>
+    <text x="50" y="166" fill="#0f172a" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="800" letter-spacing=".4">AL REDOWAN</text>
+    <text x="50" y="211" fill="#0f172a" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="800" letter-spacing=".4">AHAMED FAHIM</text>
+    <rect x="52" y="235" width="74" height="3" rx="1.5" fill="url(#edge)"/>
+    <text x="52" y="270" fill="#334155" font-family="Arial, Helvetica, sans-serif" font-size="17">AI Systems  <tspan fill="#34d399">/</tspan>  Automation  <tspan fill="#34d399">/</tspan>  Web Engineering</text>
+    <text x="52" y="300" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="15">Learning cybersecurity through hands-on, responsible practice.</text>
+    <g transform="translate(52 332)">
+      <rect width="148" height="31" rx="6" fill="#ecfeff" stroke="#0e7490"/>
+      <circle cx="15" cy="15.5" r="4" fill="#22d3ee"/>
+      <text x="28" y="20" fill="#0e7490" font-family="monospace" font-size="11">BUILD / SHIP</text>
+      <rect x="158" width="143" height="31" rx="6" fill="#ecfdf5" stroke="#15803d"/>
+      <circle cx="173" cy="15.5" r="4" fill="#34d399"/>
+      <text x="186" y="20" fill="#15803d" font-family="monospace" font-size="11">LEARN / SECURE</text>
+      <rect x="311" width="142" height="31" rx="6" fill="#f5f3ff" stroke="#6d28d9"/>
+      <circle cx="326" cy="15.5" r="4" fill="#a78bfa"/>
+      <text x="339" y="20" fill="#6d28d9" font-family="monospace" font-size="11">AUTOMATE</text>
+    </g>
+  </g>
+
+  <g transform="translate(720 83)">
+    <circle cx="210" cy="143" r="152" fill="none" stroke="#7dd3fc" stroke-width="1" stroke-dasharray="3 9"/>
+    <circle cx="210" cy="143" r="126" fill="none" stroke="#b6c5d6" stroke-width="1"/>
+    <circle cx="210" cy="143" r="108" fill="none" stroke="#0e7490" stroke-width="1" stroke-dasharray="7 7"/>
+    <path d="M210 17V44M210 242V269M84 143H111M309 143H336" stroke="#22d3ee" stroke-width="2" opacity=".8"/>
+    <path d="M210 58L287 88V151C287 204 255 240 210 262C165 240 133 204 133 151V88Z" fill="#ffffff" stroke="url(#edge)" stroke-width="2.4"/>
+    <path d="M210 77L269 100V151C269 191 246 219 210 238C174 219 151 191 151 151V100Z" fill="#eff6ff" stroke="#1d4ed8" stroke-opacity=".65"/>
+    <path d="M183 139L201 157L240 116" fill="none" stroke="#34d399" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" filter="url(#soft)"/>
+    <path d="M183 139L201 157L240 116" fill="none" stroke="#047857" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="210" y="290" fill="#0e7490" text-anchor="middle" font-family="monospace" font-size="11" letter-spacing="2">RESPONSIBLE ENGINEERING</text>
+  </g>
+
+  <g transform="translate(860 73)">
+    <rect x="118" y="4" width="190" height="42" rx="8" fill="#f7fafe" stroke="#b6c5d6"/>
+    <circle cx="137" cy="25" r="4" fill="#34d399"/>
+    <text x="150" y="29" fill="#cbd5e1" font-family="monospace" font-size="11">ACCESS / VERIFIED</text>
+  </g>
+  <g transform="translate(815 344)">
+    <path d="M0 0H314" stroke="#b6c5d6"/>
+    <text x="0" y="22" fill="#64748b" font-family="monospace" font-size="10" letter-spacing="1.3">PROFILE SIGNATURE</text>
+    <text x="314" y="22" fill="#34d399" text-anchor="end" font-family="monospace" font-size="10">BUILD WITH PURPOSE_</text>
+  </g>
+</svg>
