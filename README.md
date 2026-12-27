@@ -1,12 +1,16 @@
 <div align="center">
 
-<img src="./assets/cyber-hero.svg" width="100%" alt="AL Redowan Ahamed Fahim — independent developer focused on AI systems, automation, web engineering and cybersecurity learning." />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cyber-hero.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/cyber-hero-light.svg">
+  <img src="./assets/cyber-hero.svg" width="100%" alt="AL Redowan Ahamed Fahim — independent developer focused on AI systems, automation, web engineering and cybersecurity learning." />
+</picture>
 
 <br/>
 
 <a href="https://github.com/alredowanahmed?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-0B1220?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
 <a href="https://www.linkedin.com/in/alredowanahmed"><img src="https://img.shields.io/badge/LINKEDIN-0B1220?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
-<a href="https://alredowanahmed.pro.bd"><img src="https://img.shields.io/badge/PORTFOLIO-0B1220?style=for-the-badge&logo=firefox&logoColor=67E8F9" alt="Portfolio" /></a>
+<a href="https://github.com/alredowanahmed?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-0B1220?style=for-the-badge&logo=github&logoColor=white" alt="Projects" /></a>
 <a href="mailto:fahimdj071@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0B1220?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
 
 <br/><br/>
@@ -26,7 +30,11 @@ I'm **AL Redowan Ahamed Fahim**, an independent developer from Bangladesh intere
 
 I enjoy turning ideas into working applications—from interface design and frontend development to API integrations, agent workflows, and product documentation. Alongside software development, I'm learning cybersecurity fundamentals through hands-on practice and responsible research.
 
-<img src="./assets/cyber-about.svg" width="100%" alt="Three focus areas: product engineering, AI systems and automation, and responsible cybersecurity learning." />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cyber-about.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/cyber-about-light.svg">
+  <img src="./assets/cyber-about.svg" width="100%" alt="Three focus areas: product engineering, AI systems and automation, and responsible cybersecurity learning." />
+</picture>
 
 **What I value**
 - Building things that solve a real problem.
@@ -114,13 +122,17 @@ Cybersecurity is an area I'm actively learning and exploring. My interests inclu
 
 <div align="center">
 
-<a href="https://alredowanahmed.pro.bd"><img src="https://img.shields.io/badge/Portfolio-0B1220?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio" /></a>
+<a href="https://github.com/alredowanahmed?tab=repositories"><img src="https://img.shields.io/badge/Projects-0B1220?style=for-the-badge&logo=github&logoColor=white" alt="Projects" /></a>
 <a href="https://www.linkedin.com/in/alredowanahmed"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://github.com/alredowanahmed"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="mailto:fahimdj071@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 <br/><br/>
-<img src="./assets/cyber-footer.svg" width="100%" alt="Build with purpose. Learn continuously. Connect and collaborate." />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cyber-footer.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/cyber-footer-light.svg">
+  <img src="./assets/cyber-footer.svg" width="100%" alt="Build with purpose. Learn continuously. Connect and collaborate." />
+</picture>
 
 <sub>Independent developer · Bangladesh · Building, learning, and documenting real work.</sub>
 
