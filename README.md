@@ -1,105 +1,127 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,45:172554,100:2563EB&height=190&section=header&text=AL%20Redowan%20Ahamed%20Fahim&fontSize=34&fontColor=F8FAFC&fontAlignY=38&desc=Developer%20%7C%20AI%20Agents%20%7C%20Automation&descAlignY=60&descSize=15" width="100%" alt="AL Redowan Ahamed Fahim — Developer, AI Agents and Automation" />
-  <h3>Building useful digital products and practical developer tools.</h3>
-  <p>
-    <a href="https://alredowanahmed.pro.bd">Portfolio</a> ·
-    <a href="https://github.com/alredowanahmed?tab=repositories">Projects</a> ·
-    <a href="https://www.linkedin.com/in/alredowanahmed">LinkedIn</a>
-  </p>
+
+<img src="./assets/cyber-hero.svg" width="100%" alt="AL Redowan Ahamed Fahim — independent developer focused on AI systems, automation, web engineering and cybersecurity learning." />
+
+<br/>
+
+<a href="https://github.com/alredowanahmed?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-0B1220?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
+<a href="https://www.linkedin.com/in/alredowanahmed"><img src="https://img.shields.io/badge/LINKEDIN-0B1220?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
+<a href="https://alredowanahmed.pro.bd"><img src="https://img.shields.io/badge/PORTFOLIO-0B1220?style=for-the-badge&logo=firefox&logoColor=67E8F9" alt="Portfolio" /></a>
+<a href="mailto:fahimdj071@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0B1220?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/WEB%20ENGINEERING-0E7490?style=flat-square" alt="Web Engineering" />
+<img src="https://img.shields.io/badge/AI%20SYSTEMS-166534?style=flat-square" alt="AI Systems" />
+<img src="https://img.shields.io/badge/AUTOMATION-5B21B6?style=flat-square" alt="Automation" />
+<img src="https://img.shields.io/badge/CYBERSECURITY%20LEARNING-334155?style=flat-square" alt="Cybersecurity Learning" />
+
 </div>
 
 ---
 
-## About
+## `01` / About
 
-I'm **AL Redowan Ahamed Fahim**, a Bangladesh-based student and independent developer interested in building useful web products, AI agent workflows, and automation tools.
+I'm **AL Redowan Ahamed Fahim**, an independent developer from Bangladesh interested in building useful digital products, AI-assisted systems, and practical automation.
 
-I enjoy taking projects from an idea to a working implementation—focusing on practical functionality, clean interfaces, useful integrations, and clear documentation.
+I enjoy turning ideas into working applications—from interface design and frontend development to API integrations, agent workflows, and product documentation. Alongside software development, I'm learning cybersecurity fundamentals through hands-on practice and responsible research.
 
-- Building and improving web applications.
-- Exploring AI agents, Model Context Protocol (MCP), and developer automation.
-- Working with frontend applications, APIs, and Supabase-backed products.
-- Learning through hands-on cybersecurity and OSINT projects.
+<img src="./assets/cyber-about.svg" width="100%" alt="Three focus areas: product engineering, AI systems and automation, and responsible cybersecurity learning." />
 
-## Focus areas
+**What I value**
+- Building things that solve a real problem.
+- Clear architecture, useful documentation, and maintainable code.
+- Practical experimentation over exaggerated claims.
+- Privacy, permission, and responsible use of technology.
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Web_Development-111827?style=for-the-badge&logo=react&logoColor=61DAFB" alt="Web Development" />
-  <img src="https://img.shields.io/badge/AI_Agents-111827?style=for-the-badge&logo=openai&logoColor=white" alt="AI Agents" />
-  <img src="https://img.shields.io/badge/MCP_Tools-111827?style=for-the-badge&logo=protocols.io&logoColor=white" alt="MCP Tools" />
-  <img src="https://img.shields.io/badge/Automation-111827?style=for-the-badge&logo=n8n&logoColor=EA4B71" alt="Automation" />
-  <img src="https://img.shields.io/badge/Cybersecurity_Learning-111827?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Cybersecurity Learning" />
-</div>
+## `02` / Focus Areas
 
-## Selected projects
+| Domain | Current focus |
+|---|---|
+| **Web engineering** | React, TypeScript, responsive UI, APIs, and full-stack product development |
+| **AI systems** | AI-assisted applications, agent skills, MCP integrations, and model-powered workflows |
+| **Automation** | Connecting tools and services into repeatable workflows |
+| **Security learning** | Web security fundamentals, Linux, OSINT concepts, and defensive thinking |
+
+## `03` / Selected Projects
 
 <table>
   <tr>
-    <td width="50%">
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/alredowanahmed/BashaBari">BashaBari</a></h3>
-      <p>A Bangladesh-focused rental and property platform connecting landlords and tenants directly.</p>
-      <sub>React · Supabase · PropTech</sub>
+      <p>A Bangladesh-focused rental platform built around property discovery and direct landlord–tenant connections.</p>
+      <sub>React · TypeScript · Supabase · PropTech</sub>
+      <p><a href="https://bashabari.pro.bd">↗ Live platform</a></p>
     </td>
-    <td width="50%">
-      <h3><a href="https://github.com/alredowanahmed/hermes">Hermes</a></h3>
-      <p>AI-agent and developer-tool exploration, including agent workflows and local tooling.</p>
-      <sub>AI agents · Developer tools</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/alredowanahmed/universal-content-hook-engine">Universal Content Hook Engine</a></h3>
-      <p>A reusable AI-agent skill and local MCP toolkit for video-hook generation, analysis, visual ideas, and script planning.</p>
-      <sub>AI skill · MCP · Node.js</sub>
-    </td>
-    <td width="50%">
-      <h3><a href="https://alredowanahmed.pro.bd">Portfolio</a></h3>
-      <p>Personal profile, selected work, and links to my projects and online presence.</p>
-      <sub>Portfolio · Bangladesh</sub>
+      <p>A portable AI agent skill and local MCP toolkit for generating, reviewing, and adapting video hooks.</p>
+      <sub>Agent Skills · MCP · Node.js · Content tooling</sub>
+      <p><a href="https://alredowanahmed.github.io/universal-content-hook-engine/">↗ Project site</a></p>
     </td>
   </tr>
   <tr>
-    <td colspan="2">
-      <h3><a href="https://github.com/alredowanahmed?tab=repositories">Technical experiments</a></h3>
-      <p>Browse public repositories covering web applications, automation, and technical learning.</p>
-      <sub>Projects · Experiments</sub>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/alredowanahmed/youtube-thumbnail-strategist">YouTube Thumbnail Strategist</a></h3>
+      <p>An agent-neutral skill for research-led video packaging, thumbnail concepts, creative briefs, and design critique.</p>
+      <sub>AI Agent Skill · YouTube · Creative strategy</sub>
+      <p><a href="https://alredowanahmed.github.io/youtube-thumbnail-strategist/">↗ Project site</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/alredowanahmed/espotrs-result">Esports Result</a></h3>
+      <p>A tournament dashboard for recording match results, calculating standings, and exporting result cards.</p>
+      <sub>React · TypeScript · Vite · Gemini</sub>
+      <p><a href="https://espotrs-result.vercel.app">↗ Live app</a></p>
     </td>
   </tr>
 </table>
 
-## Technologies and tools
+More experiments and source code are available in the [repository archive](https://github.com/alredowanahmed?tab=repositories).
+
+## `04` / Technology Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,vite,nodejs,supabase,git,github,linux,vscode" alt="HTML, CSS, JavaScript, React, Vite, Node.js, Supabase, Git, GitHub, Linux and VS Code" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,nodejs,supabase,firebase,git,github,linux,vscode" alt="HTML, CSS, JavaScript, TypeScript, React, Vite, Node.js, Supabase, Firebase, Git, GitHub, Linux and VS Code" />
 </div>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/AI%20Agent%20Workflows-20232A?style=flat-square" alt="AI Agent Workflows" />
-  <img src="https://img.shields.io/badge/Model%20Context%20Protocol-20232A?style=flat-square" alt="Model Context Protocol" />
-  <img src="https://img.shields.io/badge/API%20Integration-20232A?style=flat-square" alt="API Integration" />
-  <img src="https://img.shields.io/badge/OSINT%20Learning-20232A?style=flat-square" alt="OSINT Learning" />
-</p>
+<div align="center">
 
-## GitHub overview
+![AI and agent workflows](https://img.shields.io/badge/AI%20%26%20Agent%20Workflows-20232A?style=flat-square)
+![Model Context Protocol](https://img.shields.io/badge/Model%20Context%20Protocol-20232A?style=flat-square)
+![API integrations](https://img.shields.io/badge/API%20Integrations-20232A?style=flat-square)
+![Automation](https://img.shields.io/badge/Automation-20232A?style=flat-square)
+
+</div>
+
+## `05` / Security Learning
+
+Cybersecurity is an area I'm actively learning and exploring. My interests include understanding how web applications fail, how systems can be defended, and how security tools fit into an authorized testing workflow.
+
+**Learning themes:** web application security · Linux fundamentals · networking concepts · OSINT methodology · secure development · responsible disclosure.
+
+> **Ethical boundary:** I only support testing systems that I own or have explicit permission to assess. Any security experiments are for learning, defensive improvement, or authorized research—not unauthorized access or data collection.
+
+## `06` / GitHub Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=alredowanahmed&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub statistics for AL Redowan Ahamed Fahim" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alredowanahmed&layout=compact&hide_border=true&theme=transparent" alt="Most used programming languages on GitHub" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=alredowanahmed&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alredowanahmed&layout=compact&hide_border=true&theme=transparent" alt="Most used programming languages" />
   <br/>
   <img src="https://streak-stats.demolab.com?user=alredowanahmed&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
 </div>
 
-## Connect
+## `07` / Connect
 
 <div align="center">
-  <a href="https://alredowanahmed.pro.bd"><img src="https://img.shields.io/badge/Portfolio-0B1220?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/alredowanahmed"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://facebook.com/alredowanahmed"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
-  <a href="mailto:fahimdj071@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</div>
 
----
+<a href="https://alredowanahmed.pro.bd"><img src="https://img.shields.io/badge/Portfolio-0B1220?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/alredowanahmed"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/alredowanahmed"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="mailto:fahimdj071@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-<div align="center">
-  <sub>Focused on building, learning, and documenting real work.</sub>
+<br/><br/>
+<img src="./assets/cyber-footer.svg" width="100%" alt="Build with purpose. Learn continuously. Connect and collaborate." />
+
+<sub>Independent developer · Bangladesh · Building, learning, and documenting real work.</sub>
+
 </div>
