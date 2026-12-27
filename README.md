@@ -48,14 +48,21 @@ I enjoy taking projects from an idea to a working implementation—focusing on p
   </tr>
   <tr>
     <td width="50%">
-      <h3><a href="https://github.com/alredowanahmed?tab=repositories">Technical experiments</a></h3>
-      <p>Browse public repositories covering web applications, automation, and technical learning.</p>
-      <sub>Projects · Experiments</sub>
+      <h3><a href="https://github.com/alredowanahmed/universal-content-hook-engine">Universal Content Hook Engine</a></h3>
+      <p>A reusable AI-agent skill and local MCP toolkit for video-hook generation, analysis, visual ideas, and script planning.</p>
+      <sub>AI skill · MCP · Node.js</sub>
     </td>
     <td width="50%">
       <h3><a href="https://alredowanahmed.pro.bd">Portfolio</a></h3>
       <p>Personal profile, selected work, and links to my projects and online presence.</p>
       <sub>Portfolio · Bangladesh</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <h3><a href="https://github.com/alredowanahmed?tab=repositories">Technical experiments</a></h3>
+      <p>Browse public repositories covering web applications, automation, and technical learning.</p>
+      <sub>Projects · Experiments</sub>
     </td>
   </tr>
 </table>
